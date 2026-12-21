@@ -1,6 +1,6 @@
 # Guichet · ateliers « Claude · IA avancée pour les développeurs »
 
-Le portail des demandes d’**Oasis Digital**, une ESN fictive : un formulaire web libre → Claude extrait et qualifie la demande → des garde-fous vérifient → la demande arrive dans une base SQLite, visible dans un tableau de bord. Tout est fictif : aucune donnée réelle.
+Le portail de support client d’**Oasis Digital**, une ESN fictive qui maintient les applications d’une vingtaine d’entreprises clientes : un formulaire web libre → Claude extrait et qualifie la demande → des garde-fous vérifient → la demande arrive dans une base SQLite, visible dans un tableau de bord. Tout est fictif : aucune donnée réelle.
 
 Le fil conducteur des ateliers : **Claude Code** sur un vrai dépôt. Chaque atelier ajoute une pièce de son environnement : `CLAUDE.md`, permissions, hooks, skills, serveur MCP, sous-agents, plugin.
 
